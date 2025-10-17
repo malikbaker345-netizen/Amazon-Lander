@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Gift Card - Get $500</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #FF9900 0%, #FFB84D 50%, #FFD699 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 32px;
+            max-width: 500px;
+            width: 100%;
+            padding: 48px 32px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFF4E6;
+            color: #FF9900;
+            padding: 12px 20px;
+            border-radius: 24px;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            margin-bottom: 24px;
+        }
+
+        .badge svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #FF9900;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 32px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 66%;
+            background: #FF9900;
+            border-radius: 8px;
+            animation: progressGrow 1s ease-out;
+        }
+
+        @keyframes progressGrow {
+            from { width: 0%; }
+            to { width: 66%; }
+        }
+
+        .progress-dots {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 32px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #FF9900;
+        }
+
+        .dot.inactive {
+            background: #e0e0e0;
+        }
+
+        .step-card {
+            background: #fafafa;
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(255, 153, 0, 0.15);
+        }
+
+        .icon-wrapper {
+            background: #FF9900;
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(255, 153, 0, 0.3);
+        }
+
+        .icon-wrapper svg {
+            width: 28px;
+            height: 28px;
+            color: white;
+        }
+
+        .step-content h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #191919;
+            margin-bottom: 8px;
+        }
+
+        .step-content p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .cta-button {
+            width: 100%;
+            background: #FF9900;
+            color: white;
+            border: none;
+            padding: 20px;
+            border-radius: 16px;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 32px 0 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(255, 153, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #E68A00;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(255, 153, 0, 0.4);
+        }
+
+        .cta-button svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .incentive {
+            text-align: center;
+            color: #FF9900;
+            font-weight: 700;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .disclaimer {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            QUICK 2-STEP PROCESS
+        </div>
+
+        <h1>Unlock Your Amazon Gift Card</h1>
+        <p class="subtitle">Follow the steps below.</p>
+
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+
+        <div class="progress-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot inactive"></div>
+        </div>
+
+        <div class="step-card">
+            <div class="icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+            </div>
+            <div class="step-content">
+                <h3>Step 1 — Enter Basics</h3>
+                <p>Tap continue and submit your email + basic details so we can set up your sweepstakes entry.</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <div class="icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                    <path d="M9 12h6m-6 4h6"/>
+                </svg>
+            </div>
+            <div class="step-content">
+                <h3>Step 2 — Complete 3-5 Offers</h3>
+                <p>Choose quick offers from our partners. Each completed offer increases your chances of winning the $500 Amazon gift card.</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <div class="icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+            <div class="step-content">
+                <h3>Fast Payout</h3>
+                <p>Finish the required deals and request your payout. Simple as that.</p>
+            </div>
+        </div>
+
+        <button class="cta-button" onclick="window.location.href='https://uplevelrewarded.com/aff_c?offer_id=358&aff_id=12909'">
+            Continue
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <path d="M9 18l6-6-6-6"/>
+            </svg>
+        </button>
+
+        <p class="incentive">Takes 30-45 minutes • The more offers you complete, the better your chances!</p>
+
+        <p class="disclaimer">By continuing, you agree to the sweepstakes terms. Availability may vary by location. Completing required offers is necessary to qualify for entry.</p>
+    </div>
+</body>
+</html>
